@@ -1,18 +1,28 @@
 <!-- Header Section -->
-<div align="center">
+
 
 <img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="180" align="right"/>
 
 
-<div align="center">
-  <img src="https://media.tenor.com/UlJRgoKvQk4AAAAj/cactus-bunny.gif" width="55"/>
 
-  <img src="name.svg" width="600" style="margin-top: 20px;"/>
+<div align="center" style="white-space: nowrap;">
 
-  <img src="https://media.tenor.com/TrrbI6d6Vo0AAAAj/waal-boyss-otw.gif" width="90"/>
+  <span style="display: inline-block; position: relative; left: 0px; top: -15px;">
+    <img src="https://media.tenor.com/UlJRgoKvQk4AAAAj/cactus-bunny.gif" width="55"/>
+  </span>
+
+  <span style="display: inline-block; position: relative; left: 0px; top: 0px;">
+    <img src="name.svg" width="600"/>
+  </span>
+
+  <span style="display: inline-block; position: relative; left: 0px; top: -15px;">
+    <img src="https://media.tenor.com/TrrbI6d6Vo0AAAAj/waal-boyss-otw.gif" width="80"/>
+  </span>
+
 </div>
 
 
+<div align="center">
 
 **`A passionate dev who loves creating magical digital experiences!`**
 
