@@ -3,11 +3,11 @@
 <div align="center" style="white-space: nowrap;">
 
   <span style="display: inline-block; position: relative; left: 0px; top: -15px;">
-    <img src="https://media.tenor.com/UlJRgoKvQk4AAAAj/cactus-bunny.gif" width="55"/>
+    <img src="https://media.tenor.com/UlJRgoKvQk4AAAAj/cactus-bunny.gif" width="45"/>
   </span>
 
   <span style="display: inline-block; position: relative; left: 0px; top: 0px;">
-    <img src="name.svg" width="600"/>
+    <img src="name.svg" width="500"/>
   </span>
 
   <span style="display: inline-block; position: relative; left: 0px; top: -15px;">
@@ -16,7 +16,7 @@
 
 </div>
 
-<img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="180" align="right"/>
+<img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="160" align="right"/>
 
 
 <div align="center">
