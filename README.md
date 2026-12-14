@@ -39,39 +39,6 @@ Heya!! I'm a developer who loves creating beautiful, functional code. When I'm n
 ---
 
 
-
-<div align="center">
-
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Minhal-Khan08&theme=vue&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-<!-- Tech Stack Section -->
-## <img src="https://media.tenor.com/14fG1fVbu2QAAAAj/break.gif" width="70"/> Tech Stack
-
-
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" title="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" title="CSS3"/>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" title="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" title="Vue.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" title="Tailwind CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" title="SASS"/>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" title="Figma"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" title="VS Code"/>
-</div>
-
----
-
 <!-- Projects Section -->
 ## <img src="https://media.tenor.com/raJbLZozdjAAAAAj/teagif-cute.gif" width="40"/> Featured Projects
 
@@ -117,19 +84,40 @@ Heya!! I'm a developer who loves creating beautiful, functional code. When I'm n
 
 ---
 
-<!-- Quote Section -->
+<!-- Tech Stack Section -->
+## <img src="https://media.tenor.com/14fG1fVbu2QAAAAj/break.gif" width="70"/> Tech Stack
+
+
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" title="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" title="TypeScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" title="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" title="CSS3"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" title="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" title="Vue.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" title="Tailwind CSS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" title="SASS"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" title="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" title="Figma"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" title="VS Code"/>
+</div>
+
+---
+
 <div align="center">
 
-## <img src="https://media.tenor.com/-8aBXr-_Rw4AAAAj/lulustickers.gif" width="70"/> Today's Inspiration
 
-> "The flower that blooms in adversity is the most rare and beautiful of all." 
-> *- Mulan*
-
-<img src="https://media.tenor.com/tMLfqg8tFQgAAAAi/divider-cute.gif" width="350"/>
+[![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Minhal-Khan08&theme=vue&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
 ---
+
+
 
 <!-- Contact & Stats Section -->
 
@@ -146,6 +134,21 @@ Heya!! I'm a developer who loves creating beautiful, functional code. When I'm n
 </div>
 
 ---
+
+<!-- Quote Section -->
+<div align="center">
+
+## <img src="https://media.tenor.com/-8aBXr-_Rw4AAAAj/lulustickers.gif" width="70"/> Today's Inspiration
+
+> "The flower that blooms in adversity is the most rare and beautiful of all." 
+> *- Mulan*
+
+<img src="https://media.tenor.com/tMLfqg8tFQgAAAAi/divider-cute.gif" width="350"/>
+
+</div>
+
+---
+
 
 <img src="https://media.tenor.com/2PVH7hArX-0AAAAj/totoro-jumping.gif" width="160" align="left"/>
 <!-- Footer -->
