@@ -1,7 +1,7 @@
 <!-- Header Section -->
 
 
-<img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="180" align="right"/>
+<img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="150" align="right"/>
 
 
 
