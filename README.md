@@ -3,7 +3,7 @@
 
 <img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="180" align="right"/>
 
-# <img src="https://media.tenor.com/UlJRgoKvQk4AAAAj/cactus-bunny.gif" width="40"/> Hiya, I'm Minhal Khan! <img src="https://media.tenor.com/TrrbI6d6Vo0AAAAj/waal-boyss-otw.gif" width="80"/>
+# <img src="https://media.tenor.com/UlJRgoKvQk4AAAAj/cactus-bunny.gif" width="40"/>  Hiya, I'm Minhal Khan! <img src="https://media.tenor.com/TrrbI6d6Vo0AAAAj/waal-boyss-otw.gif" width="80"/>
 
 **`A passionate developer who loves creating magical digital experiences!`**
 
@@ -13,12 +13,12 @@
 <!-- About Me Section -->
 ## <img src="https://media.tenor.com/-GFFdQXUv70AAAAj/spirited-away-rock.gif" width="60"/> About Me
 
-Hey there! I'm a developer with a passion for creating beautiful, functional code. When I'm not coding, you can find me exploring new technologies, drinking bubble tea, or daydreaming about my next project! I believe in writing clean, efficient code and creating user experiences that feel like magic.
+Heya!! I'm a developer who loves creating beautiful, functional code. When I'm not coding, I'm exploring new tech, drawing, or dreaming up my next project. I'm a huge Studio Ghibli and My Neighbor Totoro fan (if you couldn't tell lol), and I love creating things inspired by the magic of both the real and fictional worlds.
 
 - 🌱 Currently learning: **Next.js and Three.js**
-- 💭 Dream project: **An interactive virtual garden**
-- 🎵 Coding soundtrack: **Lofi beats and rain sounds**
-- ✨ Fun fact: **I organize my code by color!**
+- 💭 Dream project: **An interactive totoro buddy**
+- 🎵 Coding soundtrack: **Nature and rain sounds**
+- ✨ Fun fact: **I organize my code by colors!**
 
 ---
 
