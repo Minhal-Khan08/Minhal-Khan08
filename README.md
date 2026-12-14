@@ -1,10 +1,5 @@
 <!-- Header Section -->
 
-
-<img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="100" align="right"/>
-
-
-
 <div align="center" style="white-space: nowrap;">
 
   <span style="display: inline-block; position: relative; left: 0px; top: -15px;">
@@ -20,6 +15,8 @@
   </span>
 
 </div>
+
+<img src="https://media.tenor.com/ey19edbYNpUAAAAj/totoro.gif" width="180" align="right"/>
 
 
 <div align="center">
