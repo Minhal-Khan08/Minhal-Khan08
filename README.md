@@ -38,21 +38,7 @@ Heya!! I'm a developer who loves creating beautiful, functional code. When I'm n
 
 ---
 
-<!-- Contact & Stats Section -->
 
-## <img src="https://media.tenor.com/2ukorA7EEqkAAAAj/kirby.gif" width="55"/> Let's Connect!
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:minhal84069@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/myprofile)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://myportfolio.com)
-
-![](https://komarev.com/ghpvc/?username=Minhal-Khan08&color=blueviolet&style=flat-square)
-
-</div>
-
----
 
 <div align="center">
 
@@ -144,6 +130,23 @@ Heya!! I'm a developer who loves creating beautiful, functional code. When I'm n
 </div>
 
 ---
+
+<!-- Contact & Stats Section -->
+
+## <img src="https://media.tenor.com/2ukorA7EEqkAAAAj/kirby.gif" width="55"/> Let's Connect!
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:minhal84069@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/myprofile)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://myportfolio.com)
+
+![](https://komarev.com/ghpvc/?username=Minhal-Khan08&color=blueviolet&style=flat-square)
+
+</div>
+
+---
+
 <img src="https://media.tenor.com/2PVH7hArX-0AAAAj/totoro-jumping.gif" width="160" align="left"/>
 <!-- Footer -->
 <div align="center">
