@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Creative Galaxy ✦</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --lime: #C3DA89;
+  --wisteria: #C5A6D8;
+  --pink: #E76E7B;
+  --gold: #F0DB4F;
+  --peach: #DF7E4D;
+  --blue: #99BBD9;
+  --dark: #27313A;
+  --card: #303B46;
+  --muted: #AAB3BE;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 60px 0;
+  overflow-x: hidden;
+
+  font-family: 'Nunito', sans-serif;
+  color: #FFFFFF;
+
+  background:
+    radial-gradient(ellipse at 15% 10%, #C5A6D818, transparent 35%),
+    radial-gradient(ellipse at 85% 85%, #99BBD918, transparent 35%),
+    var(--dark);
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  padding: 0 20px;
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  color: var(--peach);
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 12px 0;
+  color: #FFFFFF;
+  letter-spacing: -1px;
+}
+
+h1 span {
+  color: var(--pink);
+  text-shadow: 0 0 18px #E76E7B70;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.section-label {
+  text-align: center;
+  color: var(--wisteria);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* SLIDER */
+
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  cursor: grab;
+  padding: 20px 0 35px;
+  touch-action: pan-y;
+  user-select: none;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 7%,
+    black 93%,
+    transparent
+  );
+}
+
+.slider.dragging {
+  cursor: grabbing;
+}
+
+/* Moving track */
+
+.track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+  padding: 5px 12px;
+
+  animation: slide 28s linear infinite;
+  will-change: transform;
+}
+
+/* Continuous leftward movement */
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause on hover */
+
+.slider:hover .track {
+  animation-play-state: paused;
+}
+
+/* PROJECT CARDS */
+
+.project-card {
+  display: block;
+  flex: 0 0 290px;
+
+  padding: 14px;
+  border-radius: 18px;
+
+  background: var(--card);
+  border: 1px solid #FFFFFF18;
+
+  text-decoration: none;
+  color: #FFFFFF;
+
+  box-shadow: 0 8px 25px #00000025;
+
+  transition:
+    transform .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-9px);
+  border-color: var(--accent);
+  box-shadow:
+    0 0 20px var(--glow),
+    0 15px 30px #00000035;
+}
+
+/* PROJECT IMAGES */
+
+.project-image {
+  overflow: hidden;
+  height: 170px;
+  border-radius: 13px;
+  background: #3B4653;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* PROJECT DETAILS */
+
+.project-number {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 5px 11px;
+
+  border-radius: 20px;
+  background: var(--accent);
+  color: #27313A;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.project-card h2 {
+  font-size: 19px;
+  color: #FFFFFF;
+  margin: 12px 0 7px;
+}
+
+.project-card p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+  min-height: 44px;
+  margin: 0;
+}
+
+.project-link {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+  margin-top: 14px;
+}
+
+/* FOOTER */
+
+.footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 2px;
+  padding: 10px 15px;
+}
+
+.footer span {
+  color: var(--pink);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  body {
+    padding-top: 40px;
+  }
+
+  .project-card {
+    flex-basis: 260px;
+  }
+
+  .track {
+    gap: 16px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation-play-state: paused;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="eyebrow">
+    ✧ A LITTLE CORNER OF MY UNIVERSE ✧
+  </div>
+
+  <h1>
+    My Creative Galaxy <span>✦</span>
+  </h1>
+
+  <p class="subtitle">
+    Little ideas, big dreams, and things I've created along the way.
+  </p>
+</header>
+
+<p class="section-label">
+  ✧ EXPLORE MY FEATURED PROJECTS ✧
+</p>
+
+<div class="slider" id="slider">
+  <div class="track" id="track">
+
+    <!-- PROJECT 01: SCIENCE EXHIBITION -->
+
+    <a class="project-card"
+       style="--accent:#C3DA89;--glow:#C3DA8950"
+       href="https://github.com/Minhal-Khan08/SCI-EXHIBITION-REPO"
+       target="_blank" rel="noopener noreferrer">
+
+      <div class="project-image">
+        <img src="images/sci-exhibition.png"
+             alt="Science exhibition"
+             draggable="false">
+      </div>
+
+      <span class="project-number">01 · SCIENCE</span>
+
+      <h2>Exploring Physics Through Code</h2>
+
+      <p>
+        An interactive science exhibition project
+        exploring physics through creative coding.
+      </p>
+
+      <span class="project-link">Explore project ↗</span>
+    </a>
+
+
+    <!-- PROJECT 02: SEASONAL PLAYLIST -->
+
+    <a class="project-card"
+       style="--accent:#C5A6D8;--glow:#C5A6D850"
+       href="https://github.com/Minhal-Khan08/SEASONAL-PLAYLIST-REPO"
+       target="_blank" rel="noopener noreferrer">
+
+      <div class="project-image">
+        <img src="images/seasonal-playlist.png"
+             alt="Seasonal Playlist"
+             draggable="false">
+      </div>
+
+      <span class="project-number">02 · CREATIVE</span>
+
+      <h2>Seasonal Playlist</h2>
+
+      <p>
+        A musical collection inspired by seasons,
+        moods, and memories.
+      </p>
+
+      <span class="project-link">Explore project ↗</span>
+    </a>
+
+
+    <!-- PROJECT 03: PENDULUM ANIMATION -->
+
+    <a class="project-card"
+       style="--accent:#F0DB4F;--glow:#F0DB4F50"
+       href="https://github.com/Minhal-Khan08/PENDULUM-REPO"
+       target="_blank" rel="noopener noreferrer">
+
+      <div class="project-image">
+        <img src="images/pendulum-animation.png"
+             alt="Pendulum animation"
+             draggable="false">
+      </div>
+
+      <span class="project-number">03 · JAVASCRIPT</span>
+
+      <h2>Pendulum Animation</h2>
+
+      <p>
+        A physics-inspired pendulum simulation
+        brought to life with JavaScript.
+      </p>
+
+      <span class="project-link">Explore project ↗</span>
+    </a>
+
+
+    <!-- PROJECT 04: PORTFOLIO WEBSITE -->
+
+    <a class="project-card"
+       style="--accent:#99BBD9;--glow:#99BBD950"
+       href="https://github.com/Minhal-Khan08/PORTFOLIO-REPO"
+       target="_blank" rel="noopener noreferrer">
+
+      <div class="project-image">
+        <img src="images/portfolio-web.png"
+             alt="Portfolio website"
+             draggable="false">
+      </div>
+
+      <span class="project-number">04 · WEB DESIGN</span>
+
+      <h2>My Portfolio Web</h2>
+
+      <p>
+        A personal space showcasing creativity,
+        experiments, and web development.
+      </p>
+
+      <span class="project-link">Explore project ↗</span>
+    </a>
+
+
+    <!-- PROJECT 05: CUTE BUDDY -->
+
+    <a class="project-card"
+       style="--accent:#E76E7B;--glow:#E76E7B50"
+       href="https://github.com/Minhal-Khan08/CUTE-BUDDY-REPO"
+       target="_blank" rel="noopener noreferrer">
+
+      <div class="project-image">
+        <img src="images/cute-buddy.png"
+             alt="Cute Buddy"
+             draggable="false">
+      </div>
+
+      <span class="project-number">05 · FUN PROJECT</span>
+
+      <h2>Cute Buddy</h2>
+
+      <p>
+        A cute little creation made with
+        curiosity, code, and imagination.
+      </p>
+
+      <span class="project-link">Explore project ↗</span>
+    </a>
+
+  </div>
+</div>
+
+<div class="footer">
+  <span>✧</span>
+  DRAG TO EXPLORE · CLICK TO VISIT · MADE WITH LOVE
+  <span>✧</span>
+</div>
+
+
+<script>
+const slider = document.getElementById("slider");
+const track = document.getElementById("track");
+
+// Duplicate all cards to create a seamless loop.
+
+const originalCards = [...track.children];
+
+originalCards.forEach(card => {
+  const clone = card.cloneNode(true);
+
+  clone.setAttribute("aria-hidden", "true");
+
+  track.appendChild(clone);
+});
+
+
+// Dragging controls.
+
+let isDragging = false;
+let startX = 0;
+let startScroll = 0;
+let moved = false;
+let resumeTimer;
+
+
+// Start dragging.
+
+slider.addEventListener("pointerdown", e => {
+
+  if (e.button !== 0 && e.pointerType === "mouse") return;
+
+  clearTimeout(resumeTimer);
+
+  isDragging = true;
+  moved = false;
+
+  startX = e.clientX;
+  startScroll = slider.scrollLeft;
+
+  slider.classList.add("dragging");
+  slider.setPointerCapture(e.pointerId);
+
+});
+
+
+// Move cards with pointer.
+
+slider.addEventListener("pointermove", e => {
+
+  if (!isDragging) return;
+
+  const distance = e.clientX - startX;
+
+  if (Math.abs(distance) > 5) {
+    moved = true;
+  }
+
+  slider.scrollLeft = startScroll - distance;
+
+});
+
+
+// Finish dragging.
+
+function stopDragging() {
+
+  if (!isDragging) return;
+
+  isDragging = false;
+
+  slider.classList.remove("dragging");
+
+  if (moved) {
+    resumeTimer = setTimeout(() => {
+      moved = false;
+    }, 120);
+  }
+
+}
+
+slider.addEventListener("pointerup", stopDragging);
+slider.addEventListener("pointercancel", stopDragging);
+slider.addEventListener("lostpointercapture", stopDragging);
+
+
+// Avoid opening a card when the visitor has dragged.
+
+slider.addEventListener("click", e => {
+
+  if (moved) {
+    e.preventDefault();
+    e.stopPropagation();
+    moved = false;
+  }
+
+}, true);
+
+</script>
+
+</body>
+</html>
